@@ -3,6 +3,9 @@ The FindLeadIIResMdl network was empirical evaluated (training and validation) w
 Our basis was this work [4] benchmarks, which utilized NVIDIA GeForce RTX 2080 Ti GPUs, are documented in the study's official GitHub repository. Please, cite our document [0].
 
 STEPS:
+0) To download our document[0]:
+Website: https://www.mdpi.com/2079-9292/16/1/209
+PDF Version: https://www.mdpi.com/2079-9292/16/1/209/pdf
 1) git clone https://github.com/helme/ecg_ptbxl_benchmarking.git [4]. It's going to take time because it will download the dataset [1].
 2) cd Documents/ecg_ptbxl_benchmarking/
 2.1) cd code
@@ -21,7 +24,7 @@ For your reference:
 
 
 REFERENCES
-[0] Nolasco-Jáuregui, O. and Rosales-Lagarde, A. Localized Single-Lead and ECG Reconstruction via FindLeadIIResMdl and Low-VRAM Optimization Hardware–Software Co-Design: The Wearable Etiqueta v1.2. Electronics.
+[0] Nolasco-Jáuregui, O., & Rosales-Lagarde, A. (2027). Localized Single-Lead and ECG Reconstruction via FindLeadIIResMdl and Low-VRAM Optimization Hardware–Software Co-Design: The Wearable Etiqueta v1.2. Electronics, 16(1), 209. https://doi.org/10.3390/electronics0004638815
 
 [1] Wagner, P.; Strodthoff, N.; Bousseljot, R.; Samek, W.; Schaeffter, T. PTB-XL, a large publicly available electrocardiography dataset (version 1.0.3). PhysioNet 2022, RRID:SCR_007345. https://doi.org/10.13026/kfzx-aw45.
 
